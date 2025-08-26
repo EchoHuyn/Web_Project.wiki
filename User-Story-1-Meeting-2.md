@@ -54,9 +54,11 @@ $age = 20;
 ```
 
 - Xuất dữ liệu:
+ **   echo có thể in nhiều giá trị cùng lúc.
+ **  print chỉ in một giá trị và trả về 1 (ít dùng hơn).
 
 ```php
-echo "Xin chào"; 
+echo "Xin chào", " ", "Laravel!"; 
 print "Hello";
 ```
 
