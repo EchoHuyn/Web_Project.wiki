@@ -178,7 +178,7 @@ echo $plus(3, 4); // 7
 
 ---
 
-- 5. Vai trò của PHP trong phát triển web
+# 5. Vai trò của PHP trong phát triển web
 
 - Sinh nội dung **HTML động** theo dữ liệu hoặc yêu cầu người dùng.
 - **Xử lý form**: nhận dữ liệu nhập từ người dùng, kiểm tra, lưu trữ.
