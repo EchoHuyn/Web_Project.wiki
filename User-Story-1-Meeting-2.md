@@ -1,4 +1,4 @@
-````markdown
+
 Welcome to the Web_Project wiki!  
 Sprint --> 4 user Stories  
 
@@ -19,7 +19,7 @@ PHP (Hypertext Preprocessor) là một ngôn ngữ lập trình kịch bản ch�
 ?>
 ````
 
-* Có thể xen lẫn với HTML:
+- Có thể xen lẫn với HTML:
 
 ```html
 <html>
@@ -31,14 +31,14 @@ PHP (Hypertext Preprocessor) là một ngôn ngữ lập trình kịch bản ch�
 </html>
 ```
 
-* Kết thúc lệnh: mỗi lệnh kết thúc bằng `;`.
+- Kết thúc lệnh: mỗi lệnh kết thúc bằng `;`.
 
 ```php
 $x = 10;
 echo $x;
 ```
 
-* Ghi chú (comments):
+- Ghi chú (comments):
 
 ```php
 // comment một dòng
@@ -46,14 +46,14 @@ echo $x;
 /* comment nhiều dòng */
 ```
 
-* Biến: bắt đầu bằng `$`, phân biệt hoa/thường.
+- Biến: bắt đầu bằng `$`, phân biệt hoa/thường.
 
 ```php
 $name = "An";
 $age = 20;
 ```
 
-* Xuất dữ liệu:
+- Xuất dữ liệu:
 
 ```php
 echo "Xin chào"; 
@@ -66,7 +66,7 @@ print "Hello";
 
 ## 3.1. Cấu trúc rẽ nhánh
 
-* **if – else**
+-  **if – else**
 
 ```php
 if ($age >= 18) {
@@ -76,7 +76,7 @@ if ($age >= 18) {
 }
 ```
 
-* **if – elseif – else**
+- **if – elseif – else**
 
 ```php
 if ($score >= 9) echo "Xuất sắc";
@@ -84,7 +84,7 @@ elseif ($score >= 7) echo "Khá";
 else echo "Trung bình";
 ```
 
-* **switch – case**
+- **switch – case**
 
 ```php
 switch ($day) {
@@ -96,7 +96,7 @@ switch ($day) {
 
 ## 3.2. Cấu trúc lặp (Loops)
 
-* **for**
+- **for**
 
 ```php
 for ($i = 1; $i <= 5; $i++) {
@@ -104,7 +104,7 @@ for ($i = 1; $i <= 5; $i++) {
 }
 ```
 
-* **while**
+- **while**
 
 ```php
 $i = 1;
@@ -114,7 +114,7 @@ while ($i <= 3) {
 }
 ```
 
-* **do...while**
+- **do...while**
 
 ```php
 $i = 1;
@@ -124,7 +124,7 @@ do {
 } while ($i <= 2);
 ```
 
-* **foreach**
+- **foreach**
 
 ```php
 $fruits = ["Táo", "Cam", "Chuối"];
@@ -137,7 +137,7 @@ foreach ($fruits as $f) {
 
 # 4. Hàm (Functions)
 
-* **Định nghĩa hàm**
+- **Định nghĩa hàm**
 
 ```php
 function greet($name) {
@@ -146,7 +146,7 @@ function greet($name) {
 echo greet("Nam"); // Xin chào Nam
 ```
 
-* **Tham số mặc định**
+- **Tham số mặc định**
 
 ```php
 function greet($name = "bạn") {
@@ -156,7 +156,7 @@ greet();        // Xin chào bạn
 greet("Lan");   // Xin chào Lan
 ```
 
-* **Truyền tham chiếu**
+- **Truyền tham chiếu**
 
 ```php
 function addOne(&$num) { 
@@ -167,7 +167,7 @@ addOne($x);
 echo $x; // 6
 ```
 
-* **Hàm ẩn danh (closure)**
+- **Hàm ẩn danh (closure)**
 
 ```php
 $plus = function($a, $b) {
@@ -178,18 +178,15 @@ echo $plus(3, 4); // 7
 
 ---
 
-# 5. Vai trò của PHP trong phát triển web
+- 5. Vai trò của PHP trong phát triển web
 
-* Sinh nội dung **HTML động** theo dữ liệu hoặc yêu cầu người dùng.
-* **Xử lý form**: nhận dữ liệu nhập từ người dùng, kiểm tra, lưu trữ.
-* **Kết nối cơ sở dữ liệu**: MySQL, PostgreSQL, SQLite…
-* **Quản lý session & cookie**: duy trì đăng nhập, giỏ hàng.
-* **Xây dựng API/back-end**: làm nền cho web hoặc app di động giao tiếp (JSON, XML).
-* **Tích hợp framework**: Laravel, Symfony… giúp phát triển nhanh, theo mô hình MVC.
+- Sinh nội dung **HTML động** theo dữ liệu hoặc yêu cầu người dùng.
+- **Xử lý form**: nhận dữ liệu nhập từ người dùng, kiểm tra, lưu trữ.
+- **Kết nối cơ sở dữ liệu**: MySQL, PostgreSQL, SQLite…
+- **Quản lý session & cookie**: duy trì đăng nhập, giỏ hàng.
+- **Xây dựng API/back-end**: làm nền cho web hoặc app di động giao tiếp (JSON, XML).
+- **Tích hợp framework**: Laravel, Symfony… giúp phát triển nhanh, theo mô hình MVC.
 
 ---
 
-```
 
-👉 Bạn có muốn mình viết tiếp phần **Laravel (Routing – Controller – View – Migration – ORM)** vào cùng tài liệu này để thành “wiki hoàn chỉnh” cho cả PHP + Laravel không?
-```
